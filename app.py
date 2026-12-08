@@ -34,6 +34,11 @@ def terms():
     return render_template("terms.html")
 
 
+@app.route("/privacy")
+def privacy():
+    return render_template("privacy.html")
+
+
 @app.route("/profile")
 def profile():
     return "Profile page — coming in Step 4"
